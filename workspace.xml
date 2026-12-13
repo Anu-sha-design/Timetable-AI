@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="03ac9154-cf68-4b63-b0d8-1187ed185437" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3902340749956998" />
+      <entry key="MS500" value="3.158252979260261" />
+      <entry key="S2" value="8.565626149372424" />
+      <entry key="S5" value="18.559385188299505" />
+      <entry key="S10" value="27.90533513201197" />
+      <entry key="S30" value="38.797393456527985" />
+      <entry key="S60" value="43.185120405028385" />
+      <entry key="M2" value="46.357067048879294" />
+      <entry key="M5" value="50.16182870121321" />
+      <entry key="M10" value="56.57014030799658" />
+      <entry key="M15" value="61.84845493639445" />
+      <entry key="M30" value="70.76664416431477" />
+      <entry key="H1" value="77.43297078937763" />
+      <entry key="H2" value="85.46949476020299" />
+      <entry key="H4" value="114.76588466344406" />
+      <entry key="D1" value="255.1685790978853" />
+      <entry key="W1" value="312.69093036127737" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="4.3605407891690775E-215" />
+      <entry key="M2" value="6.603439095781081E-108" />
+      <entry key="M5" value="1.342480761274565E-43" />
+      <entry key="M10" value="3.6639879384006806E-22" />
+      <entry key="M15" value="5.120385867314612E-15" />
+      <entry key="M30" value="7.155687155902404E-8" />
+      <entry key="H1" value="2.6750116179004546E-4" />
+      <entry key="H2" value="0.01635546275071558" />
+      <entry key="H4" value="0.127888477787154" />
+      <entry key="D1" value="0.7098042080019255" />
+      <entry key="W1" value="0.9522129452739344" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3382281637523974" />
+      <entry key="MS500" value="3.135034736076006" />
+      <entry key="S2" value="8.549029533908294" />
+      <entry key="S5" value="18.544430698091585" />
+      <entry key="S10" value="27.893862834894218" />
+      <entry key="S30" value="38.79199169883329" />
+      <entry key="S60" value="43.18209342432016" />
+      <entry key="M2" value="46.355432977155765" />
+      <entry key="M5" value="50.161114221725434" />
+      <entry key="M10" value="56.56972891509615" />
+      <entry key="M15" value="61.84815066968637" />
+      <entry key="M30" value="70.76646668603948" />
+      <entry key="H1" value="77.4331387808949" />
+      <entry key="H2" value="85.48575788152786" />
+      <entry key="H4" value="114.89358866034327" />
+      <entry key="D1" value="255.8782329505424" />
+      <entry key="W1" value="313.6431147155085" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3M461vuTLddU9jRujxj6ItuToL7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/LATITUDE 7420/Desktop/TimetableCSP",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="TimetableCSP" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\WelcomeScreen\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/TimetableCSP" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/TimetableCSP/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="03ac9154-cf68-4b63-b0d8-1187ed185437" name="Changes" comment="" />
+      <created>1794597280829</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794597280829</updated>
+      <workItem from="1794597281843" duration="5580000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/TimetableCSP$main.coverage" NAME="main Coverage Results" MODIFIED="1794640527226" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TimetableCSP" />
+  </component>
+</project>
